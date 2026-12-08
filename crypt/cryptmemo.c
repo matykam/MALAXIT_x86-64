@@ -1,6 +1,4 @@
-#include <linux/types.h>
-#include <linux/random.h>
-#include <asm/processor.h>
+
 /*
  *эта программа используется для
  *как алгоритм для рандомизации последовательности
